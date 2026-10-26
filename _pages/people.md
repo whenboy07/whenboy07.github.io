@@ -984,6 +984,31 @@ toc: true
             </div>
         </div>
         <div class="memberimg">
+            <img class="img-circle" src="../images/Member/RuiLi.png" hover="../images/Member/RuiLi.png" style="height: 100%; width: 100%; object-fit: contain"> <br>
+            <div class="info1">
+                Rui Li<br>
+                2026 -<br>
+                2lee.raymond@gmail.com<br>
+            </div>
+            <div class="info2">
+                Rui Li<br>
+                Robot Interpretability<br>
+                BS(UChicago)<br>
+            </div>
+        </div>
+        <div class="memberimg">
+            <img class="img-circle" src="../images/Member/YixuanZhang.jpg" hover="../images/Member/YixuanZhang.jpg" style="height: 100%; width: 100%; object-fit: contain"> <br>
+            <div class="info1">
+                Yixuan Zhang<br>
+                2026 -<br>
+            </div>
+            <div class="info2">
+                Yixuan Zhang<br>
+                Embodied AI<br>
+                BEng(NEU)<br>
+            </div>
+        </div>
+        <div class="memberimg">
             <img class="img-circle" src="../images/Member/ShaolongZhu.jpg" hover="../images/Member/ShaolongZhu.jpg" style="height: 100%; width: 100%; object-fit: contain"> <br>
             <div class="info1">
                 Shaolong Zhu<br>
@@ -1019,7 +1044,27 @@ toc: true
                 BEng&BS(THU)<br>
             </div>
         </div>
+        <div class="memberimg">
+            <img class="img-circle" src="../images/Member/ZijianLin.jpg" hover="../images/Member/ZijianLin.jpg" style="height: 100%; width: 100%; object-fit: contain"> <br>
+            <div class="info1">
+                Zijian Lin<br>
+                2027 -<br>
+            </div>
+            <div class="info2">
+                Zijian Lin<br>
+                Robotics<br>
+                BEng(SWJTU)<br>
+            </div>
+        </div>
     </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
     <br>
     <br>
     <br>
