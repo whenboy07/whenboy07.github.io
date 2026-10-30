@@ -774,7 +774,7 @@ toc: true
                 2025 -<br>
             </div>
             <div class="info2">
-                Yang Xu<br>
+                Hekun Tian<br>
                 Embodied AI<br>
                 BEng(XJTU)<br>
             </div>
