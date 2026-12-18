@@ -1156,12 +1156,12 @@ toc: true
     - Ziwu Song, Ph.D. Student (2026), now at Xsquare Robot.<br>
     - Chao Wang, Ph.D. Student (2026), now at Tencent Wechat.<br>
     - Kit-Wa Sou, Ph.D. Student (2026), now at Avant Robotics.<br>
-    - Qinghao Xu, Ph.D. Student (2026).<br>
-    - Jiarong Li, Ph.D. Student (2026).<br>
+    - Qinghao Xu, Ph.D. Student (2026), now Associate Professor, Hefei University of Technology.<br>
+    - Jiarong Li, Ph.D. Student (2026), now Assistant Research Professor, Pengcheng Laboratory.<br>
     - Xinyue Chai, MS Student (2026), now at ByteDance.<br>
     - Ruize Zhang, MS Student (2026), now at MiniMax.<br>
     - Changxu Wei, MS Student (2026), now Ph.D. Student at PolyU of HK.<br>
-    - Xuan Zhang, MS Student (2026).<br>
+    - Xuan Zhang, MS Student (2026), now at a leading state-owned enterprise (SOE) research institute.<br>
     - Ran Yu, MS Student (2026), now at Xsquare Robot.<br>
     - Xingting Yang, MS Student (2026), now at NetEase Games.<br>
     - Liguang Ruan, MS Student (2026), now at ByteDance.<br>

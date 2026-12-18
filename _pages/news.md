@@ -5,6 +5,7 @@ permalink: /news/
 author_profile: true
 ---
 # 2026
+* [2026/12] Five papers have been accepted by ICLR 2027. Congrats to Lingfeng, Yixian, Ruslan, Huaze, Yuhao and Guangyu.
 * [2026/12] I am honored to receive Career Award from Ministry of Science and Technology.
 * [2026/12] CheckVLA has been accepted by AAAI 2027. Congrats to Yushan!
 * [2026/09] Junhao won the first place in ECCV 2026 DexGraspMotion Challenge. Congrats to Junhao!

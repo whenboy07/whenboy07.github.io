@@ -39,6 +39,7 @@ Please email me with a copy of your CV if you are interested.
 * **[2026/08] Yan won first place in the library scenario event at the 2nd World Humanoid Robot Games. Congrats to Yan!**
 * **[2026/01] Our work on biomimetic multimodal tactile sensor inspired by multispectral vision of pigeons (SuperTac) has been published on [Nature Sensors Volume 1](https://www.nature.com/articles/s44460-025-00006-y). Congrates to Shoujie and Tong!**
 * **[2025/09] Our work on flexible integrated robot has been accepted by Science Advances (SA) as front cover. Congrats to Xiaosa!**
+* [2026/12] Five papers have been accepted by ICLR 2027. Congrats to Lingfeng, Yixian, Ruslan, Huaze, Yuhao and Guangyu.
 * [2026/12] I am honored to receive Career Award from Ministry of Science and Technology.
 * [2026/12] CheckVLA has been accepted by AAAI 2027. Congrats to Yushan!
 * [2026/09] Junhao won the first place in ECCV 2026 DexGraspMotion Challenge. Congrats to Junhao!
