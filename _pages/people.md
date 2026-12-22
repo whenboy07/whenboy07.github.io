@@ -1129,7 +1129,7 @@ toc: true
     <br>
     <br>
     <br>
-    <h2>Visiting Students</h2>
+    <!-- <h2>Visiting Students</h2>
     <div class="card" >
         <div class="memberimg">
             <img class="img-circle" src="../images/Member/YinghaoGao.jpg" hover="../images/Member/YinghaoGao.jpg" style="height: 100%; width: 100%; object-fit: contain"> <br>
@@ -1151,8 +1151,9 @@ toc: true
     <br>
     <br>
     <br>
-    <br>
+    <br> -->
     <h2>Alumni</h2>
+    - Yinghao Gao, Visiting Student (2026), now Ph.D. Student at KU Leuven.<br>
     - Ziwu Song, Ph.D. Student (2026), now at Xsquare Robot.<br>
     - Chao Wang, Ph.D. Student (2026), now at Tencent Wechat.<br>
     - Kit-Wa Sou, Ph.D. Student (2026), now at Avant Robotics.<br>
@@ -1174,7 +1175,7 @@ toc: true
     - Shilong Mu, MS Student (2025), now running a startup company.<br>
     - Zehao Li, MS Student (2025), now at ChinaMobileInternet (Guangzhou).<br>
     - Changshuo Ge, MS Student (2025), now at Bytedance (Shanghai).<br>
-    - Siqi Ping, MS Student (2025).<br>
+    - Siqi Ping, MS Student (2025), now Ph.D Student at The University of HK.<br>
     - Runze Zhao, MS Student (2025), now at China Life (Beijing).<br>
     - Shuting Zhang, MS Student (2025), now at Shopee (Shanghai).<br>
     - Zhenpeng Shi, MS Student (2025), now RL engineer at Xiaomi (Beijing).<br>
