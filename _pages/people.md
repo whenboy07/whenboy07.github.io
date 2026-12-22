@@ -864,6 +864,16 @@ toc: true
             </div>
         </div>
         <div class="memberimg">
+            <img class="img-circle" src="../images/Member/XinyuYang.png" hover="../images/Member/XinyuYang.png" style="height: 100%; width: 100%; object-fit: contain"> <br>
+            <div class="info1">
+                Xinyu Yang<br>
+                2025 -<br>
+            </div>
+            <div class="info2">
+                Xinyu Yang<br>
+            </div>
+        </div>
+        <div class="memberimg">
             <img class="img-circle" src="../images/Member/MengtaoOu.jpg" hover="../images/Member/MengtaoOu.jpg" style="height: 100%; width: 100%; object-fit: contain"> <br>
             <div class="info1">
                 Mengtao Ou<br>
